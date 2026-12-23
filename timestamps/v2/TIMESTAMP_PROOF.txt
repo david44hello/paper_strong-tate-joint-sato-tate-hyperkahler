@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-23 13:50:59 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: d2b5b6acba06f44aa41424ce09b1fe4c7a15c14c067cba855e6298e00cf3574e
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-23 13:50:58 UTC (signed by DigiCert, serial 0x287394A0D9EFC12A82FC780E0B57C726; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-23 13:50 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981317 at 2026-12-23 15:06:02 UTC (block hash 00000000000000000000f6f691593b5877f0e4f1554dcc3bc6882e725949902d; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -23,8 +23,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 d2b5b6acba06f44aa41424ce09b1fe4c7a15c14c067cba855e6298e00cf3574e) at 2026-12-23 13:50:58 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): strong_tate_joint_sato_tate_hyperkahler_v2_frozen.pdf.tsr certifies strong_tate_joint_sato_tate_hyperkahler_v2_frozen.pdf (SHA-256 a5e241a4ad722b9657abbc36978cbf443ac0cafa3211d05fecb9238baf0f70df) at 2026-12-23 13:50:58 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 d2b5b6acba06f44aa41424ce09b1fe4c7a15c14c067cba855e6298e00cf3574e) — Pending Bitcoin confirmation — submitted 2026-12-23 13:50 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): strong_tate_joint_sato_tate_hyperkahler_v2_frozen.pdf.ots certifies strong_tate_joint_sato_tate_hyperkahler_v2_frozen.pdf (SHA-256 a5e241a4ad722b9657abbc36978cbf443ac0cafa3211d05fecb9238baf0f70df) — Pending Bitcoin confirmation — submitted 2026-12-23 13:50 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 d2b5b6acba06f44aa41424ce09b1fe4c7a15c14c067cba855e6298e00cf3574e) — Confirmed in Bitcoin block #981317 at 2026-12-23 15:06:02 UTC (block 00000000000000000000f6f691593b5877f0e4f1554dcc3bc6882e725949902d).
+- OpenTimestamps (.ots): strong_tate_joint_sato_tate_hyperkahler_v2_frozen.pdf.ots certifies strong_tate_joint_sato_tate_hyperkahler_v2_frozen.pdf (SHA-256 a5e241a4ad722b9657abbc36978cbf443ac0cafa3211d05fecb9238baf0f70df) — Confirmed in Bitcoin block #981317 at 2026-12-23 15:06:02 UTC (block 00000000000000000000f6f691593b5877f0e4f1554dcc3bc6882e725949902d).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
