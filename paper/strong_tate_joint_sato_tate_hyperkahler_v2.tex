@@ -27,13 +27,15 @@
 \subjclass[2020]{Primary 14C25, 11G40; Secondary 14J42, 11F80}
 \keywords{Tate conjecture, strong Tate conjecture, Sato--Tate law, hyperk\"ahler varieties, cubic fourfolds, Kuga--Satake construction, potential automorphy, Mumford--Tate conjecture}
 
+\usepackage{xurl}
+\dimen\footins=9.2in
 \begin{document}
 
 \maketitle
 
 \begin{center}
 \vspace{-1.2\baselineskip}
-\footnotesize First version: December 17, 2026. This version: December 17, 2026.
+\footnotesize \href{https://doi.org/10.5281/zenodo.25321958}{December 17, 2026}\textsuperscript{\normalfont 1} \textperiodcentered{} \href{https://mathpreprints.org/LGUQV.HZRSL}{mathpreprints.org/LGUQV.HZRSL}
 \end{center}
 \vspace{0.5\baselineskip}
 
@@ -42,9 +44,17 @@ Let X over the rationals be a projective hyperk\"ahler variety of K3 Hilbert sch
 
 For K3 Hilbert scheme type we prove the strong Tate conjecture in every codimension of every power if the Galois action on geometric divisors becomes abelian over a compositum of a Galois totally real or CM field and a nilpotent Galois extension. The reduction to divisors in all dimensions uses the cohomology ring and genuine quadratic characters. The same test suffices for tenfolds obtained by resolving O'Grady moduli spaces on K3 surfaces. For cubics and their Fano varieties of lines together one tests codimension-two classes on the cubic. For crepant resolutions of singular OG6-varieties one tests algebraic classes on the resolution itself. The conclusions include the completed equations in every degree and persist after arbitrary towers of cyclic extensions.
 
-The mixed product theorem allows two independent simple factors of type A1 in the connected derived group. In particular, subject to the divisor test, it covers arbitrary products of Hilbert schemes of two unrelated K3 surfaces of Picard number at least nineteen and any number of Picard-number-twenty surfaces. For every CM abelian surface over any number field we obtain the full conclusions for all products of its generalized Kummer varieties and Hilbert schemes, with no bound on lengths and no finite-action hypothesis. We also treat all generalized Kummer varieties of length a power of two on products of elliptic curves with full rational two-torsion over totally real or CM fields. For algebraicity of Tate classes alone the mixed result reaches transcendental rank five, with at most two geometric isogeny classes of simple CM surface factors per dihedral normal closure of degree eight in the associated abelian varieties. Key algebraic steps of the proofs are verified in Lean.\footnotemark
+The mixed product theorem allows two independent simple factors of type A1 in the connected derived group. In particular, subject to the divisor test, it covers arbitrary products of Hilbert schemes of two unrelated K3 surfaces of Picard number at least nineteen and any number of Picard-number-twenty surfaces. For every CM abelian surface over any number field we obtain the full conclusions for all products of its generalized Kummer varieties and Hilbert schemes, with no bound on lengths and no finite-action hypothesis. We also treat all generalized Kummer varieties of length a power of two on products of elliptic curves with full rational two-torsion over totally real or CM fields. For algebraicity of Tate classes alone the mixed result reaches transcendental rank five, with at most two geometric isogeny classes of simple CM surface factors per dihedral normal closure of degree eight in the associated abelian varieties.\footnotemark[2]
 \end{abstract}
-\footnotetext{Theorems A--D themselves, which rest on the cohomology of hyperk\"ahler and abelian varieties, the Mumford--Tate conjecture, potential automorphy and automorphic L-functions, are not formalized. Steps of their proofs are verified in Lean 4: the embedding (2.1) of quadratic spaces of dimension at most three; the splitting of isometries in odd dimension and the extended action (3.3); the dihedral plane of Section 4.3 and its invariant subspaces in two copies; the group calculation for (4.2); the group-theoretic steps of the finite test of Section 5.1; nilpotence, subnormality, complete reducibility, and induction from a line for irreducible representations with finite nilpotent projective image (Section 5.3); the example of Section 5.4 with its matrices (5.6), including the failure of virtual induction from linear characters of subnormal subgroups; the congruence kernels of Section 6.4; the recovery of strings from their exponent multiplicities for each bounded type in Section 7.2; and the signs, real traces and tensor swap of Section 7.5. They are checked with lake comparator using nanoda 0.4.32. Lean source: \url{https://github.com/david44hello/paper_strong-tate-joint-sato-tate-hyperkahler/tree/v1/lean}}
+{\renewcommand{\footnotesize}{\fontsize{5.8}{6.6}\selectfont}
+\footnotetext[1]{\raggedright Public chronology (UTC; \href{https://github.com/david44hello/paper_strong-tate-joint-sato-tate-hyperkahler/tree/main/timestamps}{timestamp proofs} on GitHub):
+\leftmargini=2\labelsep\begin{itemize}\raggedright
+\item \textbf{2026-12-17, 21:42 UTC} --- v1: \href{https://doi.org/10.5281/zenodo.25321958}{doi:10.5281/zenodo.25321958} (latest \href{https://doi.org/10.5281/zenodo.25321957}{25321957}) $\cdot$ \href{https://github.com/david44hello/paper_strong-tate-joint-sato-tate-hyperkahler/tree/v1}{GitHub v1} $\cdot$ \href{https://hexagonmath.org/2612.03675}{Hexagon 2612.03675}
+\item \textbf{2026-12-23, 13:50 UTC} --- v2: \href{https://doi.org/10.5281/zenodo.25567662}{doi:10.5281/zenodo.25567662} $\cdot$ \href{https://github.com/david44hello/paper_strong-tate-joint-sato-tate-hyperkahler/tree/v2}{GitHub v2}
+\end{itemize}}
+\footnotetext[2]{\raggedright Lean~4 source: \url{https://github.com/david44hello/paper_strong-tate-joint-sato-tate-hyperkahler/tree/v1/lean} (checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32). All 40 checked statements (hyperbolic-plane quadratic embeddings of dimension at most three in~Section~2.1, the scalar commutant step in~Section~2.3, odd-dimension isometry splitting and extended action~(3.3) in~Section~3.1, dihedral-plane and two-copy invariant-subspace lemmas in~Section~4.3, unimodular kernel decomposition~(4.2) in~Section~4.5, subgroup/product/elementary closure and sufficient condition for the finite test in~Section~5.1, nilpotent central extensions, subnormality, semisimplicity, and monomial line induction in~Section~5.3, the matrix counterexample~(5.6) and virtual-induction obstruction in~Section~5.4, central cyclic extensions and congruence kernels in~Section~6.4, multiset string recovery in~Section~7.2, and permutation signs, real traces, and tensor-swap determinants in~Section~7.5) are proved unconditionally using only Lean's three standard axioms. Theorems~A--D themselves, hyperk\"ahler and cubic cohomology rings, LLV decompositions, Kuga--Satake correspondences, Mumford--Tate and Faltings inputs, potential automorphy, automorphic L-functions, and Wiener--Ikehara equidistribution are not formalized as stated.}
+}
+\setcounter{footnote}{2}
 
 \newpage
 \setcounter{tocdepth}{1}
@@ -666,7 +676,7 @@ All references to a finite test below permit, in particular, actions becoming ab
 \end{enumerate}
 
 \section*{Acknowledgments}
-This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini.
+This work was done overwhelmingly by AI models, under author's supervision and steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author assumes full responsibility for the correctness of this manuscript.
 
 \begin{thebibliography}{HLTT}
 
